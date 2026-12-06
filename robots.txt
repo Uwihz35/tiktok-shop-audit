@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://uwihz35.github.io/tiktok-shop-audit/sitemap.xml

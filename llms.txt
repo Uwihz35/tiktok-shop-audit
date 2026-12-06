@@ -1,0 +1,22 @@
+# TikTok Shop Audit by Zuhri
+
+> A TikTok Shop audit service for sellers, run by Zuhri, a TikTok Shop strategist based in Indonesia (Fiverr: @zuhristrategist). The audit checks product listings, pricing, content and live selling, ads, and shop health, and delivers the findings as a practical 7-day GMV action plan. Packages: Basic $50 (2-day delivery), Standard $75 (3-day delivery), Premium $150 (4-day delivery). Orders are placed through Fiverr. The audit does not guarantee a specific sales or GMV increase.
+
+## Pages
+
+- [Homepage — TikTok Shop Audit Service](https://uwihz35.github.io/tiktok-shop-audit/): What the audit is, who it is for, the five audit areas, package prices, how ordering works, and short FAQs.
+- [TikTok Shop Audit Checklist (free guide)](https://uwihz35.github.io/tiktok-shop-audit/audit-guide.html): Why TikTok Shop sales and GMV drop, what to check first, and a step-by-step checklist for shop health, listings, pricing, content and live selling, and ads, plus common seller mistakes.
+- [FAQ](https://uwihz35.github.io/tiktok-shop-audit/faq.html): Direct answers — audit cost ($50/$75/$150), delivery time (2/3/4 days), what is included, why GMV drops, what to provide, who performs the audit, and how to order.
+- [About Zuhri](https://uwihz35.github.io/tiktok-shop-audit/about.html): Who Zuhri is, his positioning as a TikTok Shop strategist, his background (including 9+ years of warehouse and material management experience), and links to Fiverr and GitHub.
+
+## Key facts
+
+- Service name: TikTok Shop Audit with a 7-Day GMV Action Plan
+- Provider: Zuhri (@zuhristrategist on Fiverr), Indonesia, working worldwide
+- Order link: https://www.fiverr.com/zuhristrategist/do-a-tiktok-shop-audit-with-a-7-day-gmv-action-plan
+- Prices: Basic $50 / 2 days, Standard $75 / 3 days, Premium $150 / 4 days
+- Audit areas: product listings, pricing, content and live selling, ads, shop health
+- Deliverable: audit findings plus a prioritised 7-day GMV action plan
+- No account password is required from buyers; orders and communication run through Fiverr
+- No guaranteed sales or GMV figures are promised
+- GitHub (secondary): https://github.com/Uwihz35
